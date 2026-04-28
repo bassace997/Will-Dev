@@ -1,0 +1,117 @@
+
+% Please answer 'yes' or 'no'.
+Would you like to enter the initial configuration dialog? [yes/no]: 
+% Please answer 'yes' or 'no'.
+Would you like to enter the initial configuration dialog? [yes/no]: no
+
+
+
+Press RETURN to get started!
+
+
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet0/0, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet0/1, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet0/2, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet0/3, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet1/0, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet1/1, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet1/2, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Ethernet1/3, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial2/0, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial2/1, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial2/2, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial2/3, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial3/0, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial3/1, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial3/2, changed state to up
+*Dec 23 13:30:56.007: %LINK-3-UPDOWN: Interface Serial3/3, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/0, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/1, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/2, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/3, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/0, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/1, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/2, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/3, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial2/0, changed state to up
+*Dec 23 13:30:57.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial2/1, changed state to up
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial2/1, changed state to down
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial2/2, changed state to down
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial2/3, changed state to down
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial3/0, changed state to down
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial3/1, changed state to down
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial3/2, changed state to down
+*Dec 23 13:31:25.019: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial3/3, changed state to down
+*Dec 23 13:31:47.271: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial2/0, changed state to down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet0/0, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet0/1, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet0/2, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet0/3, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet1/0, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet1/1, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet1/2, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Ethernet1/3, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Serial2/0, changed state to administratively down
+*Dec 23 13:32:16.911: %LINK-5-CHANGED: Interface Serial2/1, changed state to administratively down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/0, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/1, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/2, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet0/3, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/0, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/1, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/2, changed state to down
+*Dec 23 13:32:17.911: %LINEPROTO-5-UPDOWN: Line protocol on Interface Ethernet1/3, changed state to down
+*Dec 23 13:32:23.199: %SYS-5-RESTART: System restarted --
+Cisco IOS Software, Linux Software (I86BI_LINUX-JK9S-M), Version 15.0(1)XJR111.358, INTERIM SOFTWARE
+Synced to V122_49_YST273_111_101108, Branch: mtrose
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2012 by Cisco Systems, Inc.
+Compiled Sun 08-Jan-12 07:38 by integ
+Router>
+Router>
+Router>
+Router>
+Router>
+Router>terminal width 511
+Router>
+Router>terminal length 0
+Router>
+Router>
+Router>
+Router>
+Router>
+Router>
+Router>enable
+Router#
+Router#
+Router#
+Router#
+Router#
+Router#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+Router(config)#
+Router(config)#
+Router(config)#
+Router(config)#hostname R1
+R1(config)#
+R1(config)#enable secret password123
+R1(config)#
+R1(config)#line vty 0 4
+R1(config-line)#
+R1(config-line)# password password123
+R1(config-line)#
+R1(config-line)# login
+R1(config-line)#
+R1(config-line)#end
+R1#
+R1#
+R1#
+R1#write memory
+Building configuration...
+[OK]
+R1#
+R1#
+*Dec 23 13:32:32.483: %SYS-5-CONFIG_I: Configured from console by console
+R1#
+R1#
+R1#exit
